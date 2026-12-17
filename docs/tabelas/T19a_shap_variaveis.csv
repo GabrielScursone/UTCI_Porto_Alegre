@@ -1,0 +1,148 @@
+﻿h;variavel;familia;media_abs_shap
+1;utci;Histórico do UTCI;4,6071
+1;t;Temperatura;0,7044
+1;hora_sin;Calendário e Sol (hora-alvo);0,4575
+1;elev_sol_alvo;Calendário e Sol (hora-alvo);0,3778
+1;clim_alvo;Climatologia (hora-alvo);0,2893
+1;ghi_claro_alvo;Calendário e Sol (hora-alvo);0,2758
+1;hora_cos;Calendário e Sol (hora-alvo);0,2747
+1;vraj;Vento;0,2644
+1;utci_mesma_hora_ontem;Histórico do UTCI;0,2535
+1;t_tend3;Temperatura;0,2468
+1;td;Umidade;0,1936
+1;vvel;Vento;0,1579
+1;rad_w;Radiação e nebulosidade;0,1176
+1;kt_atual;Radiação e nebulosidade;0,1041
+1;rad_mesma_hora_ontem;Radiação e nebulosidade;0,0818
+1;t_lag1;Temperatura;0,0717
+1;utci_lag1;Histórico do UTCI;0,0609
+1;utci_max24;Histórico do UTCI;0,0584
+1;anom_atual;Histórico do UTCI;0,0575
+1;p_tend24;Pressão;0,0550
+1;utci_media24;Histórico do UTCI;0,0537
+1;kt_ultimo;Radiação e nebulosidade;0,0428
+1;p_tend3;Pressão;0,0370
+1;utci_tend24;Histórico do UTCI;0,0351
+1;prec_soma24;Precipitação;0,0347
+1;doy_cos;Calendário e Sol (hora-alvo);0,0344
+1;rad_soma24;Radiação e nebulosidade;0,0313
+1;vvel_media6;Vento;0,0307
+1;doy_sin;Calendário e Sol (hora-alvo);0,0281
+1;utci_tend3;Histórico do UTCI;0,0273
+1;ur_lag24;Umidade;0,0273
+1;p_est;Pressão;0,0262
+1;utci_lag12;Histórico do UTCI;0,0200
+1;ur;Umidade;0,0197
+1;utci_min24;Histórico do UTCI;0,0190
+1;dep_orvalho;Temperatura;0,0190
+1;utci_lag6;Histórico do UTCI;0,0155
+1;utci_lag2;Histórico do UTCI;0,0131
+1;prec;Precipitação;0,0127
+1;utci_lag3;Histórico do UTCI;0,0101
+1;t_lag3;Temperatura;0,0101
+1;utci_lag48;Histórico do UTCI;0,0100
+1;prec_soma72;Precipitação;0,0089
+1;t_max24;Temperatura;0,0084
+1;t_mesma_hora_ontem;Temperatura;0,0080
+1;vvel_lag24;Vento;0,0073
+1;utci_lag24;Histórico do UTCI;0,0069
+1;t_min24;Temperatura;0,0060
+1;t_lag24;Temperatura;0,0057
+6;clim_alvo;Climatologia (hora-alvo);3,0395
+6;utci_mesma_hora_ontem;Histórico do UTCI;1,5155
+6;td;Umidade;1,0399
+6;anom_atual;Histórico do UTCI;0,6222
+6;t;Temperatura;0,5187
+6;vraj;Vento;0,4215
+6;ghi_claro_alvo;Calendário e Sol (hora-alvo);0,3757
+6;p_tend24;Pressão;0,3525
+6;elev_sol_alvo;Calendário e Sol (hora-alvo);0,2787
+6;prec_soma24;Precipitação;0,2689
+6;rad_mesma_hora_ontem;Radiação e nebulosidade;0,2451
+6;p_est;Pressão;0,1688
+6;utci_max24;Histórico do UTCI;0,1612
+6;kt_ultimo;Radiação e nebulosidade;0,1461
+6;utci_media24;Histórico do UTCI;0,1380
+6;kt_atual;Radiação e nebulosidade;0,1373
+6;t_tend3;Temperatura;0,1359
+6;t_mesma_hora_ontem;Temperatura;0,1334
+6;utci_tend24;Histórico do UTCI;0,1123
+6;prec;Precipitação;0,1044
+6;utci;Histórico do UTCI;0,0960
+6;p_tend3;Pressão;0,0867
+6;t_max24;Temperatura;0,0769
+6;doy_sin;Calendário e Sol (hora-alvo);0,0656
+6;rad_w;Radiação e nebulosidade;0,0643
+6;utci_lag1;Histórico do UTCI;0,0631
+6;rad_soma24;Radiação e nebulosidade;0,0627
+6;dep_orvalho;Temperatura;0,0590
+6;t_lag1;Temperatura;0,0539
+6;utci_lag48;Histórico do UTCI;0,0520
+6;prec_soma72;Precipitação;0,0476
+6;doy_cos;Calendário e Sol (hora-alvo);0,0466
+6;ur_lag24;Umidade;0,0433
+6;utci_lag12;Histórico do UTCI;0,0407
+6;ur;Umidade;0,0406
+6;utci_tend3;Histórico do UTCI;0,0400
+6;utci_min24;Histórico do UTCI;0,0382
+6;vvel_media6;Vento;0,0352
+6;t_min24;Temperatura;0,0347
+6;vvel;Vento;0,0315
+6;utci_lag2;Histórico do UTCI;0,0312
+6;hora_cos;Calendário e Sol (hora-alvo);0,0301
+6;t_lag24;Temperatura;0,0293
+6;t_lag3;Temperatura;0,0230
+6;vvel_lag24;Vento;0,0215
+6;utci_lag6;Histórico do UTCI;0,0201
+6;utci_lag3;Histórico do UTCI;0,0166
+6;hora_sin;Calendário e Sol (hora-alvo);0,0159
+6;utci_lag24;Histórico do UTCI;0,0157
+24;utci;Histórico do UTCI;2,8713
+24;clim_alvo;Climatologia (hora-alvo);2,2312
+24;p_est;Pressão;0,7691
+24;p_tend3;Pressão;0,3315
+24;utci_mesma_hora_ontem;Histórico do UTCI;0,3205
+24;p_tend24;Pressão;0,3044
+24;t;Temperatura;0,2834
+24;td;Umidade;0,2681
+24;utci_lag1;Histórico do UTCI;0,2319
+24;utci_lag48;Histórico do UTCI;0,2192
+24;utci_max24;Histórico do UTCI;0,2177
+24;doy_cos;Calendário e Sol (hora-alvo);0,1781
+24;anom_atual;Histórico do UTCI;0,1427
+24;prec_soma24;Precipitação;0,1404
+24;doy_sin;Calendário e Sol (hora-alvo);0,1322
+24;t_max24;Temperatura;0,1318
+24;vraj;Vento;0,1270
+24;vvel;Vento;0,1213
+24;rad_soma24;Radiação e nebulosidade;0,1167
+24;rad_w;Radiação e nebulosidade;0,0985
+24;utci_min24;Histórico do UTCI;0,0980
+24;t_min24;Temperatura;0,0907
+24;kt_ultimo;Radiação e nebulosidade;0,0874
+24;prec_soma72;Precipitação;0,0835
+24;t_tend3;Temperatura;0,0785
+24;utci_media24;Histórico do UTCI;0,0766
+24;t_mesma_hora_ontem;Temperatura;0,0751
+24;utci_tend24;Histórico do UTCI;0,0748
+24;hora_sin;Calendário e Sol (hora-alvo);0,0726
+24;elev_sol_alvo;Calendário e Sol (hora-alvo);0,0701
+24;vvel_media6;Vento;0,0700
+24;utci_lag6;Histórico do UTCI;0,0575
+24;ur;Umidade;0,0542
+24;kt_atual;Radiação e nebulosidade;0,0535
+24;ghi_claro_alvo;Calendário e Sol (hora-alvo);0,0510
+24;dep_orvalho;Temperatura;0,0508
+24;utci_lag12;Histórico do UTCI;0,0444
+24;ur_lag24;Umidade;0,0430
+24;utci_tend3;Histórico do UTCI;0,0394
+24;utci_lag2;Histórico do UTCI;0,0389
+24;utci_lag3;Histórico do UTCI;0,0281
+24;prec;Precipitação;0,0276
+24;utci_lag24;Histórico do UTCI;0,0273
+24;hora_cos;Calendário e Sol (hora-alvo);0,0255
+24;t_lag24;Temperatura;0,0252
+24;vvel_lag24;Vento;0,0240
+24;t_lag1;Temperatura;0,0162
+24;t_lag3;Temperatura;0,0160
+24;rad_mesma_hora_ontem;Radiação e nebulosidade;0,0073

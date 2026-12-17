@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Níveis de calor em Porto Alegre, 2001–2025 · resultados do artigo</title>
+<meta name="description" content="Painel com os resultados do artigo sobre os níveis de calor do Protocolo de Calor de Porto Alegre aplicados a 25 anos de UTCI horário da estação INMET A801.">
+<meta name="theme-color" content="#0b3b4c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23c4372e%22/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Public Sans"; src: url("fonts/public-sans-variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/ibm-plex-sans-variable.woff2") format("woff2"); font-weight: 100 700; font-display: swap; }
+:root {
+  color-scheme: light;
+  --plano: #eef4f5; --superficie: #ffffff; --superficie-2: #f6f9f9;
+  --tinta: #17323c; --tinta2: #49646d; --muda: #5f777e;
+  --marca: #006d77; --marca-escura: #0b3b4c;
+  --grade: #e1eaeb; --eixo: #b9cbce; --borda: rgba(11, 59, 76, 0.12);
+  --sombra: 0 10px 26px rgba(11, 59, 76, 0.08);
+  --n1: #c3cfbf; --n2: #f5c518; --n3: #ea7a2a; --n4: #c4372e; --n5: #5a1d63;
+  --s-lightgbm: #257de0; --s-xgboost: #f47230; --s-elasticnet: #00b894;
+  --s-pers: #8a9a9e; --s-pers2: #b9c4c6; --s-clim: #3d4b50; --s-violeta: #6a4ce2; --s-amarelo: #f2a600;
+  --f-corpo: "Public Sans", system-ui, sans-serif; --f-titulo: "IBM Plex Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --plano: #0c2028; --superficie: #14323b; --superficie-2: #183a44;
+    --tinta: #eef7f6; --tinta2: #c3d9d9; --muda: #a8c2c4;
+    --marca: #75d1d0; --marca-escura: #0b3b4c;
+    --grade: #2a4a53; --eixo: #46666f; --borda: rgba(238, 247, 246, 0.13);
+    --sombra: 0 10px 26px rgba(0, 0, 0, 0.25);
+    --n1: #5e6b57; --n5: #a05cc0;
+    --s-lightgbm: #338ced; --s-xgboost: #e76624; --s-elasticnet: #00a888;
+    --s-pers: #8fa3a7; --s-pers2: #5f7479; --s-clim: #d5e2e3; --s-violeta: #9887ef; --s-amarelo: #d28e05;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plano: #0c2028; --superficie: #14323b; --superficie-2: #183a44;
+  --tinta: #eef7f6; --tinta2: #c3d9d9; --muda: #a8c2c4;
+  --marca: #75d1d0; --marca-escura: #0b3b4c;
+  --grade: #2a4a53; --eixo: #46666f; --borda: rgba(238, 247, 246, 0.13);
+  --sombra: 0 10px 26px rgba(0, 0, 0, 0.25);
+  --n1: #5e6b57; --n5: #a05cc0;
+  --s-lightgbm: #338ced; --s-xgboost: #e76624; --s-elasticnet: #00a888;
+  --s-pers: #8fa3a7; --s-pers2: #5f7479; --s-clim: #d5e2e3; --s-violeta: #9887ef; --s-amarelo: #d28e05;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--plano); color: var(--tinta); font: 15px/1.55 var(--f-corpo); }
+a { color: var(--marca); }
+header.topo { background: var(--marca-escura); color: #eef7f6; padding: clamp(20px, 4vw, 40px) clamp(16px, 4vw, 48px) 26px; }
+header.topo h1 { font: 650 clamp(24px, 3.4vw, 38px)/1.15 var(--f-titulo); margin: 0 0 10px; letter-spacing: -0.01em; }
+header.topo p { margin: 0; max-width: 78ch; color: #c9dfe1; }
+header.topo .links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; }
+header.topo .links a { color: #9fe2e0; }
+nav.secoes { position: sticky; top: 0; z-index: 20; background: var(--superficie); border-bottom: 1px solid var(--borda);
+  display: flex; gap: 4px; overflow-x: auto; padding: 8px clamp(12px, 3vw, 40px); }
+nav.secoes a { white-space: nowrap; text-decoration: none; color: var(--tinta2); font-size: 14px; padding: 6px 10px; border-radius: 8px; }
+nav.secoes a:hover { background: var(--superficie-2); color: var(--tinta); }
+nav.secoes .tema { margin-left: auto; border: 1px solid var(--borda); background: transparent; color: var(--tinta2);
+  border-radius: 8px; padding: 4px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+main { max-width: 1280px; margin: 0 auto; padding: 20px clamp(12px, 3vw, 40px) 60px; }
+section { margin: 26px 0 10px; }
+section > h2 { font: 650 22px/1.25 var(--f-titulo); margin: 0 0 6px; }
+section > p.intro { margin: 0 0 14px; color: var(--tinta2); max-width: 90ch; }
+.grade { display: grid; gap: 16px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); }
+.g3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); }
+.cartao { background: var(--superficie); border: 1px solid var(--borda); border-radius: 14px; padding: 16px 18px 14px; box-shadow: var(--sombra); min-width: 0; }
+.cartao h3 { font: 620 16px/1.3 var(--f-titulo); margin: 0 0 2px; }
+.cartao .sub { margin: 0 0 10px; color: var(--muda); font-size: 13.5px; }
+.kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+.kpi { background: var(--superficie); border: 1px solid var(--borda); border-radius: 14px; padding: 14px 16px; box-shadow: var(--sombra); }
+.kpi .rot { font-size: 13px; color: var(--tinta2); margin: 0 0 4px; }
+.kpi .val { font: 650 30px/1.1 var(--f-titulo); margin: 0; }
+.kpi .det { font-size: 12.5px; color: var(--muda); margin: 4px 0 0; }
+.kpi.heroi .val { font-size: 50px; }
+.controles { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 10px; font-size: 13.5px; color: var(--tinta2); }
+.controles select, .controles button { font: inherit; color: var(--tinta); background: var(--superficie-2); border: 1px solid var(--borda); border-radius: 8px; padding: 4px 8px; }
+.seg { display: inline-flex; border: 1px solid var(--borda); border-radius: 9px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: transparent; padding: 5px 10px; cursor: pointer; color: var(--tinta2); }
+.seg button[aria-pressed="true"] { background: var(--marca); color: #fff; }
+:root[data-theme="dark"] .seg button[aria-pressed="true"] { color: #0c2028; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .seg button[aria-pressed="true"] { color: #0c2028; } }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--tinta2); margin: 6px 0 4px; }
+.legenda .item { display: inline-flex; align-items: center; gap: 6px; }
+.legenda .item.desligado { opacity: 0.4; }
+.legenda button.item { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; padding: 2px 0; }
+.legenda .caixa { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.legenda .linha { width: 16px; height: 0; border-top: 2px solid; display: inline-block; }
+.legenda .linha.trac { border-top-style: dashed; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--tinta2); font-family: var(--f-corpo); }
+.eixo path, .eixo line { stroke: var(--eixo); }
+.eixo text { font-size: 11.5px; fill: var(--muda); }
+.grade-linhas line { stroke: var(--grade); stroke-width: 1; }
+.grade-linhas path { display: none; }
+.nota { font-size: 12.5px; color: var(--muda); margin: 8px 0 0; }
+details.tabela { margin-top: 10px; font-size: 13px; }
+details.tabela summary { cursor: pointer; color: var(--marca); }
+.rolagem { overflow-x: auto; }
+table.t { border-collapse: collapse; width: 100%; margin-top: 8px; font-variant-numeric: tabular-nums; }
+table.t th, table.t td { padding: 5px 8px; border-bottom: 1px solid var(--grade); text-align: right; white-space: nowrap; }
+table.t th:first-child, table.t td:first-child { text-align: left; white-space: normal; }
+table.t th { color: var(--tinta2); font-weight: 600; }
+#dica { position: fixed; pointer-events: none; z-index: 50; background: var(--superficie); color: var(--tinta);
+  border: 1px solid var(--borda); border-radius: 10px; padding: 8px 10px; font-size: 13px; box-shadow: var(--sombra);
+  opacity: 0; transition: opacity .08s; max-width: 280px; }
+#dica .v { font-weight: 650; font-size: 15px; }
+#dica .l { color: var(--tinta2); }
+#dica .r { display: flex; align-items: center; gap: 6px; }
+#dica .k { width: 14px; border-top: 2px solid; display: inline-block; }
+#dica .q { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.marca-hover { stroke: var(--tinta); stroke-width: 1.5; }
+footer { max-width: 1280px; margin: 0 auto; padding: 10px clamp(12px, 3vw, 40px) 50px; color: var(--muda); font-size: 13.5px; }
+.lista-downloads { columns: 2 320px; font-size: 13.5px; padding-left: 18px; }
+.lista-downloads li { break-inside: avoid; margin: 0 0 6px; }
+.selo { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 99px; font-size: 12.5px; background: var(--superficie-2); border: 1px solid var(--borda); }
+</style>
+</head>
+<body>
+<header class="topo">
+  <h1>Níveis de calor em Porto Alegre, 2001–2025</h1>
+  <p>Resultados do artigo que aplica os níveis de calor do Protocolo de Calor de Porto Alegre a 25 anos de UTCI horário da estação automática A801 do INMET (Jardim Botânico). O UTCI e as regras dos níveis são as mesmas do painel de calor do Centro de Informação em Saúde e Clima (CISC).</p>
+  <div class="links">
+    <a href="https://ciscpoa.github.io/Painel_Sensacao_Termica_POA/">Painel de Sensação Térmica do CISC</a>
+    <a href="#dados">Tabelas e código</a>
+    <a href="https://portal.inmet.gov.br/dadoshistoricos">Dados do INMET</a>
+  </div>
+</header>
+<nav class="secoes" aria-label="Seções">
+  <a href="#resumo">Resumo</a><a href="#calendario">Calendário</a><a href="#ano">Ao longo do ano</a>
+  <a href="#tendencias">Tendências</a><a href="#causas">Causas</a><a href="#previsao">Previsão</a>
+  <a href="#episodio">Episódio de 2025</a><a href="#dados">Dados e método</a>
+  <button class="tema" id="botao-tema" type="button">Tema escuro</button>
+</nav>
+<main>
+  <section id="resumo">
+    <h2>Resumo</h2>
+    <p class="intro" id="texto-resumo"></p>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section id="calendario">
+    <h2>O nível de calor de cada dia</h2>
+    <p class="intro">Cada linha é um ano e cada coluna, um dia. A cor mostra o nível que o protocolo teria emitido com as observações da estação. Passe o cursor (ou toque) num dia para ver os detalhes.</p>
+    <div class="cartao">
+      <div class="controles">
+        <span>Mostrar</span>
+        <div class="seg" id="cal-modo">
+          <button type="button" aria-pressed="true" data-v="nivel">Nível do protocolo</button>
+          <button type="button" aria-pressed="false" data-v="nivel_gatilho">Só pelo UTCI (sem as regras da noite e dos dias seguidos)</button>
+        </div>
+      </div>
+      <div class="legenda" id="cal-legenda"></div>
+      <div id="graf-calendario"></div>
+      <p class="nota">Sem cor, dias sem as 24 horas de dados (lacunas de até 2 h foram preenchidas por interpolação). Hora local UTC−3.</p>
+    </div>
+  </section>
+
+  <section id="ano">
+    <h2>Ao longo do ano e do dia</h2>
+    <p class="intro">Os níveis altos se concentram de novembro a março. Dentro do dia, o UTCI passa dos limiares do protocolo do fim da manhã ao meio da tarde.</p>
+    <div class="grade g2">
+      <div class="cartao">
+        <h3>Parcela dos dias em cada nível, por mês</h3>
+        <p class="sub">% dos dias classificados, 2001–2025</p>
+        <div class="legenda" id="mes-legenda"></div>
+        <div id="graf-mes"></div>
+        <details class="tabela"><summary>Ver tabela</summary><div class="rolagem" id="tab-mes"></div></details>
+      </div>
+      <div class="cartao">
+        <h3>Horas com o UTCI acima do limiar, por mês e hora</h3>
+        <p class="sub">% das horas válidas, 2001–2025</p>
+        <div class="controles"><span>Limiar</span>
+          <div class="seg" id="mh-limiar">
+            <button type="button" aria-pressed="false" data-v="28">≥ 28 °C</button>
+            <button type="button" aria-pressed="false" data-v="32">≥ 32 °C</button>
+            <button type="button" aria-pressed="true" data-v="34">≥ 34 °C</button>
+            <button type="button" aria-pressed="false" data-v="38">≥ 38 °C</button>
+          </div>
+        </div>
+        <div id="graf-mes-hora"></div>
+      </div>
+    </div>
+    <div class="grade g2" style="margin-top:16px">
+      <div class="cartao">
+        <h3>Frequência dos níveis</h3>
+        <p class="sub">Dias por nível no ano todo e na temporada de calor (novembro a março)</p>
+        <div class="rolagem" id="tab-frequencia"></div>
+      </div>
+      <div class="cartao">
+        <h3>O que cada regra do protocolo muda</h3>
+        <p class="sub">Dias em que a regra alterou o nível dado só pelas horas de UTCI</p>
+        <div class="rolagem" id="tab-regras"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tendencias">
+    <h2>Tendências, 2001–2025</h2>
+    <p class="intro">Contagens anuais corrigidas mês a mês pelas falhas. Linha tracejada: declive de Sen; p do teste de Mann–Kendall.</p>
+    <div class="cartao">
+      <h3>Dias por ano em cada nível</h3>
+      <p class="sub">Níveis 2 a 5 (o Nível 1 completa o ano)</p>
+      <div class="legenda" id="anos-legenda"></div>
+      <div id="graf-anos"></div>
+    </div>
+    <div class="cartao" style="margin-top:16px">
+      <div class="controles"><span>Indicador</span><select id="ind-sel"></select></div>
+      <h3 id="ind-titulo"></h3>
+      <p class="sub" id="ind-sub"></p>
+      <div id="graf-indicador"></div>
+      <details class="tabela"><summary>Ver todas as tendências</summary><div class="rolagem" id="tab-tend"></div></details>
+    </div>
+  </section>
+
+  <section id="causas">
+    <h2>Por que os dias de alerta aumentaram</h2>
+    <p class="intro">A temperatura do ar quase não mudou, mas o vento enfraqueceu e o ar ficou mais úmido. Os contrafactuais recalculam o UTCI e os níveis com a média anual de uma variável fixa.</p>
+    <div class="grade g3" id="graf-entradas"></div>
+    <div class="cartao" style="margin-top:16px">
+      <div class="controles"><span>Indicador</span>
+        <div class="seg" id="cf-ind">
+          <button type="button" aria-pressed="true" data-v="dias">Dias em Nível 3+</button>
+          <button type="button" aria-pressed="false" data-v="horas">Horas com UTCI ≥ 34 °C</button>
+        </div>
+      </div>
+      <h3>Observado e contrafactuais</h3>
+      <p class="sub">Clique na legenda para mostrar ou esconder cenários</p>
+      <div class="legenda" id="cf-legenda"></div>
+      <div id="graf-cf"></div>
+      <div class="rolagem" id="tab-cf"></div>
+    </div>
+  </section>
+
+  <section id="previsao">
+    <h2>Previsão do UTCI com dados da estação</h2>
+    <p class="intro">Modelos treinados com 2001–2023 e testados uma única vez em 2024–2025, com 1, 6 e 24 h de antecedência.</p>
+    <div class="grade g2">
+      <div class="cartao">
+        <h3>Erro por horizonte</h3>
+        <p class="sub">Raiz do erro quadrático médio (REQM), teste 2024–2025</p>
+        <div class="legenda" id="rmse-legenda"></div>
+        <div id="graf-rmse"></div>
+        <details class="tabela"><summary>Ver tabela</summary><div class="rolagem" id="tab-rmse"></div></details>
+      </div>
+      <div class="cartao">
+        <h3>Acerto nos limiares do protocolo</h3>
+        <p class="sub">Índice crítico de sucesso (CSI) para UTCI acima do limiar</p>
+        <div class="controles"><span>Limiar</span>
+          <div class="seg" id="csi-limiar">
+            <button type="button" aria-pressed="false" data-v="28">≥ 28 °C</button>
+            <button type="button" aria-pressed="false" data-v="32">≥ 32 °C</button>
+            <button type="button" aria-pressed="true" data-v="34">≥ 34 °C</button>
+            <button type="button" aria-pressed="false" data-v="38">≥ 38 °C</button>
+          </div>
+        </div>
+        <div class="legenda" id="csi-legenda"></div>
+        <div id="graf-csi"></div>
+        <details class="tabela"><summary>Ver POD, FAR e CSI</summary><div class="rolagem" id="tab-csi"></div></details>
+      </div>
+    </div>
+    <div class="grade g2" style="margin-top:16px">
+      <div class="cartao">
+        <h3>Nível do dia seguinte</h3>
+        <p class="sub">Nível só pelo UTCI, com as previsões de 24 h emitidas até as 23h do dia anterior</p>
+        <div class="controles"><span>Modelo</span><select id="cont-modelo"></select></div>
+        <div id="graf-cont"></div>
+        <div class="rolagem" id="tab-dia"></div>
+      </div>
+      <div class="cartao">
+        <h3>Confiabilidade de P(UTCI ≥ 34 °C)</h3>
+        <p class="sub">Probabilidade prevista × frequência observada (LightGBM)</p>
+        <div class="legenda" id="conf-legenda"></div>
+        <div id="graf-conf"></div>
+        <div class="rolagem" id="tab-prob"></div>
+      </div>
+    </div>
+    <div class="cartao" style="margin-top:16px">
+      <h3>O que o LightGBM usa para prever</h3>
+      <p class="sub">Parcela da média de |SHAP| por família de variáveis</p>
+      <div class="legenda" id="shap-legenda"></div>
+      <div id="graf-shap"></div>
+    </div>
+  </section>
+
+  <section id="episodio">
+    <h2 id="caso-titulo">Episódio de calor no período de teste</h2>
+    <p class="intro" id="caso-intro"></p>
+    <div class="cartao">
+      <div class="legenda" id="caso-legenda"></div>
+      <div id="graf-caso"></div>
+      <p class="nota">Faixas de fundo: limiares horários do protocolo (28, 34, 38 e 46 °C). Embaixo, o nível do protocolo observado e o nível só pelo UTCI previsto com 24 h.</p>
+    </div>
+  </section>
+
+  <section id="dados">
+    <h2>Dados e método</h2>
+    <div class="grade g2">
+      <div class="cartao">
+        <h3>Como foi feito</h3>
+        <p>Dados horários da estação automática A801 do INMET (Porto Alegre, Jardim Botânico), 2001–2025, na versão usada pelo CISC. A temperatura radiante média segue o esquema ERA5-HEAT, com a radiação global separada em direta e difusa pelo modelo de Razo, Müller e Wittwer, a onda longa do céu de Idso corrigida pela nebulosidade e o UTCI pelo polinômio de Bröde et al., com o mesmo código do painel do CISC. Os níveis seguem as regras do painel: horas com UTCI ≥ 28, 32, 34, 38 e 46 °C, recuperação na noite seguinte, persistência do Nível 2 e acúmulo de dias seguidos.</p>
+        <p>Tendências pelo teste de Mann–Kendall (com correção de Hamed e Rao) e declive de Sen; causas por contrafactuais; previsão com ElasticNet, LightGBM e XGBoost, validação em janela crescente (2018–2023) e teste em 2024–2025.</p>
+      </div>
+      <div class="cartao">
+        <h3>Tabelas para baixar</h3>
+        <ul class="lista-downloads" id="downloads"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Fonte dos dados: INMET, estação A801. UTCI e níveis calculados com o código do painel de calor do CISC (ciscpoa/Painel_Sensacao_Termica_POA). Este painel apresenta resultados de pesquisa e não substitui os alertas oficiais da Defesa Civil e da Saúde.</p>
+</footer>
+<div id="dica" role="status" aria-live="polite"></div>
+<script src="lib/d3.min.js"></script>
+<script src="dados/dashboard.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

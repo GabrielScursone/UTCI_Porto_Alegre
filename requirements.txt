@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+lightgbm>=4.3
+xgboost>=2.0
+shap>=0.45
+pythermalcomfort>=3.0
+pymannkendall>=1.4
+pillow>=10

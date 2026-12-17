@@ -1,0 +1,19 @@
+﻿indicador;n_anos;media;tau;p_mk;p_hamed_rao;sen_por_ano;sen_por_decada;variacao_relativa_decada_%;tendencia
+dias_nivel_2_ou_mais;19;117,7638;0,2573;0,1322;0,1322;0,9609;9,6085;8,1592;no trend
+dias_nivel_3_ou_mais;19;101,3029;0,3918;0,0209;0,0209;0,8000;8,0000;7,8971;increasing
+dias_nivel_4_ou_mais;19;47,2204;0,4094;0,0157;0,0000;1,1591;11,5913;24,5473;increasing
+dias_nivel_5_ou_mais;19;6,8672;0,2749;0,1052;0,1052;0,2857;2,8571;41,6055;no trend
+dias_gatilho_2_ou_mais;19;172,6224;0,3684;0,0301;0,0301;1,2940;12,9402;7,4962;increasing
+dias_gatilho_3_ou_mais;19;104,8123;0,3099;0,0689;0,0689;0,9385;9,3853;8,9544;no trend
+dias_gatilho_4_ou_mais;19;35,5779;0,3977;0,0190;0,0000;1,0968;10,9682;30,8286;increasing
+horas_utci_28;19;2036,4478;0,3801;0,0252;0,0252;20,9745;209,7451;10,2996;increasing
+horas_utci_32;19;1126,8101;0,4035;0,0174;0,0174;13,3460;133,4602;11,8441;increasing
+horas_utci_34;19;736,4827;0,3918;0,0209;0,0209;13,6095;136,0952;18,4791;increasing
+horas_utci_38;19;216,5060;0,4152;0,0143;0,0000;6,6209;66,2087;30,5805;increasing
+horas_utci_frio_9;19;397,3887;-0,4854;0,0041;0,0041;-16,2319;-162,3193;-40,8465;decreasing
+utci_max_diaria_media;19;31,1505;0,4386;0,0096;0,0096;0,0909;0,9094;2,9194;increasing
+utci_p95_horaria;19;35,9984;0,4620;0,0064;0,0000;0,0909;0,9087;2,5242;increasing
+t_max_diaria_media;19;24,9238;0,3450;0,0424;0,0424;0,0549;0,5490;2,2026;increasing
+t_min_diaria_media;19;16,0143;0,3567;0,0358;0,0358;0,0496;0,4958;3,0957;increasing
+episodios_n3_3dias;19;12,4737;0,0292;0,8869;0,8869;0,0000;0,0000;0,0000;no trend
+dias_em_episodios_n3_3dias;19;74,9474;0,3626;0,0325;0,0019;1,1429;11,4286;15,2488;increasing

@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Artigo 1 (TAAC) - rápido",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/artigo1_taac.py",
+      "args": ["--modo", "rapido"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Artigo 1 (TAAC) - completo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/artigo1_taac.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Artigo 2 (ESI) - rápido",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/artigo2_esi.py",
+      "args": ["--modo", "rapido"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Artigo 2 (ESI) - completo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/artigo2_esi.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

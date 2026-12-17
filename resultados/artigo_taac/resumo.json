@@ -1,0 +1,978 @@
+{
+  "horas_total": 219144,
+  "fracao_utci_valida": 0.9598300660752747,
+  "qc": {
+    "limite_fisico_t": 0,
+    "limite_fisico_tmax": 0,
+    "limite_fisico_tmin": 0,
+    "limite_fisico_td": 0,
+    "limite_fisico_tdmax": 0,
+    "limite_fisico_tdmin": 0,
+    "limite_fisico_ur": 0,
+    "limite_fisico_vvel": 0,
+    "limite_fisico_vraj": 0,
+    "limite_fisico_p_est": 0,
+    "limite_fisico_p_mar": 0,
+    "limite_fisico_prec": 0,
+    "limite_fisico_vdir": 0,
+    "radiacao_acima_limite_BSRN": 77,
+    "orvalho_maior_que_temperatura": 0,
+    "pico_temperatura": 0,
+    "temperatura_travada_8h": 8,
+    "utci_ibutg_sem_entrada_valida": 197
+  },
+  "conferencia_interna_utci_arquivo": {
+    "n": 210009,
+    "r": 0.9890032603150638,
+    "vies": 0.34208388932648187,
+    "mae": 0.9434328868662079
+  },
+  "faixas_horas_%": {
+    "< 28": 77.01,
+    "28–34": 14.75,
+    "34–38": 5.88,
+    "38–46": 2.36,
+    "≥ 46": 0.0
+  },
+  "horas_utci_ge_28_%": 22.994565966692182,
+  "horas_utci_ge_32_%": 12.659443475118973,
+  "horas_utci_ge_34_%": 8.245658240666346,
+  "horas_utci_ge_38_%": 2.363305299489876,
+  "pico_freq_34_jan_%": 69.23,
+  "hora_pico_freq_34_jan": 13,
+  "pico_freq_28_jan_%": 94.96,
+  "dias_classificados": 8488,
+  "dias_possiveis": 9131,
+  "frequencia_niveis": {
+    "1": {
+      "dias": 5740,
+      "%": 67.625,
+      "dias_temporada": 1309,
+      "%_temporada": 36.687
+    },
+    "2": {
+      "dias": 401,
+      "%": 4.724,
+      "dias_temporada": 305,
+      "%_temporada": 8.548
+    },
+    "3": {
+      "dias": 1275,
+      "%": 15.021,
+      "dias_temporada": 959,
+      "%_temporada": 26.878
+    },
+    "4": {
+      "dias": 928,
+      "%": 10.933,
+      "dias_temporada": 852,
+      "%_temporada": 23.879
+    },
+    "5": {
+      "dias": 144,
+      "%": 1.697,
+      "dias_temporada": 143,
+      "%_temporada": 4.008
+    }
+  },
+  "frequencia_nivel_gatilho": {
+    "1": {
+      "dias": 4470,
+      "%": 52.663,
+      "dias_temporada": 630,
+      "%_temporada": 17.657
+    },
+    "2": {
+      "dias": 1585,
+      "%": 18.673,
+      "dias_temporada": 953,
+      "%_temporada": 26.71
+    },
+    "3": {
+      "dias": 1624,
+      "%": 19.133,
+      "dias_temporada": 1234,
+      "%_temporada": 34.585
+    },
+    "4": {
+      "dias": 805,
+      "%": 9.484,
+      "dias_temporada": 747,
+      "%_temporada": 20.936
+    },
+    "5": {
+      "dias": 4,
+      "%": 0.047,
+      "dias_temporada": 4,
+      "%_temporada": 0.112
+    }
+  },
+  "efeito_regras": [
+    {
+      "regra": "Nível 2 pela UTCI rebaixado a 1 pela noite fresca (< 20 °C)",
+      "dias": 1222,
+      "%_dos_dias": 14.397
+    },
+    {
+      "regra": "Nível 3 pela UTCI rebaixado a 2 pela noite fria (< 18,5 °C)",
+      "dias": 86,
+      "%_dos_dias": 1.013
+    },
+    {
+      "regra": "Nível 2 com noite amena adiado (1º dia)",
+      "dias": 48,
+      "%_dos_dias": 0.566
+    },
+    {
+      "regra": "Nível 3 elevado a 4 por acúmulo",
+      "dias": 263,
+      "%_dos_dias": 3.098
+    },
+    {
+      "regra": "Nível 4 elevado a 5 por acúmulo",
+      "dias": 140,
+      "%_dos_dias": 1.649
+    }
+  ],
+  "noite_seguinte_valida_%": 99.61121583411877,
+  "episodios_n3": {
+    "n": 755,
+    "n_3dias_ou_mais": 290,
+    "maior": {
+      "inicio": "2016-02-06 00:00:00",
+      "fim": "2016-03-01 00:00:00",
+      "dias": "25",
+      "nivel_max": "5"
+    }
+  },
+  "tendencias": {
+    "dias_nivel_2_ou_mais": {
+      "media": 116.9207,
+      "sen_por_decada": 4.3665,
+      "p_mk": 0.0839,
+      "p_hamed_rao": 0.0839
+    },
+    "dias_nivel_3_ou_mais": {
+      "media": 99.8304,
+      "sen_por_decada": 6.5229,
+      "p_mk": 0.0054,
+      "p_hamed_rao": 0.0054
+    },
+    "dias_nivel_4_ou_mais": {
+      "media": 45.3216,
+      "sen_por_decada": 8.8533,
+      "p_mk": 0.0067,
+      "p_hamed_rao": 0.0067
+    },
+    "dias_nivel_5_ou_mais": {
+      "media": 5.8447,
+      "sen_por_decada": 2.6423,
+      "p_mk": 0.0371,
+      "p_hamed_rao": 0.0371
+    },
+    "dias_gatilho_2_ou_mais": {
+      "media": 171.2451,
+      "sen_por_decada": 8.8637,
+      "p_mk": 0.0183,
+      "p_hamed_rao": 0.0183
+    },
+    "dias_gatilho_3_ou_mais": {
+      "media": 103.4672,
+      "sen_por_decada": 6.1614,
+      "p_mk": 0.0208,
+      "p_hamed_rao": 0.0208
+    },
+    "dias_gatilho_4_ou_mais": {
+      "media": 34.0222,
+      "sen_por_decada": 7.2735,
+      "p_mk": 0.0195,
+      "p_hamed_rao": 0.0195
+    },
+    "horas_utci_28": {
+      "media": 2005.2873,
+      "sen_por_decada": 134.992,
+      "p_mk": 0.0041,
+      "p_hamed_rao": 0.0041
+    },
+    "horas_utci_32": {
+      "media": 1102.2195,
+      "sen_por_decada": 97.7264,
+      "p_mk": 0.0047,
+      "p_hamed_rao": 0.0047
+    },
+    "horas_utci_34": {
+      "media": 716.9094,
+      "sen_por_decada": 83.7977,
+      "p_mk": 0.0047,
+      "p_hamed_rao": 0.0047
+    },
+    "horas_utci_38": {
+      "media": 204.8333,
+      "sen_por_decada": 52.744,
+      "p_mk": 0.0109,
+      "p_hamed_rao": 0.0
+    },
+    "horas_utci_frio_9": {
+      "media": 405.7038,
+      "sen_por_decada": -81.0387,
+      "p_mk": 0.0083,
+      "p_hamed_rao": 0.0083
+    },
+    "utci_max_diaria_media": {
+      "media": 31.0887,
+      "sen_por_decada": 0.4865,
+      "p_mk": 0.0235,
+      "p_hamed_rao": 0.0074
+    },
+    "utci_p95_horaria": {
+      "media": 35.8778,
+      "sen_por_decada": 0.6438,
+      "p_mk": 0.0054,
+      "p_hamed_rao": 0.0054
+    },
+    "t_max_diaria_media": {
+      "media": 24.9872,
+      "sen_por_decada": 0.0805,
+      "p_mk": 0.7261,
+      "p_hamed_rao": 0.7261
+    },
+    "t_min_diaria_media": {
+      "media": 16.0519,
+      "sen_por_decada": 0.1262,
+      "p_mk": 0.3624,
+      "p_hamed_rao": 0.3624
+    },
+    "episodios_n3_3dias": {
+      "media": 11.6,
+      "sen_por_decada": 1.7914,
+      "p_mk": 0.0196,
+      "p_hamed_rao": 0.0196
+    },
+    "dias_em_episodios_n3_3dias": {
+      "media": 68.72,
+      "sen_por_decada": 17.1111,
+      "p_mk": 0.0002,
+      "p_hamed_rao": 0.0
+    }
+  },
+  "tendencias_temporada": {
+    "dias_nivel_2_ou_mais": {
+      "media": 94.9006,
+      "sen_por_decada": 8.6667,
+      "p_mk": 0.0103,
+      "p_hamed_rao": 0.0103
+    },
+    "dias_nivel_3_ou_mais": {
+      "media": 82.4018,
+      "sen_por_decada": 9.3975,
+      "p_mk": 0.0031,
+      "p_hamed_rao": 0.0031
+    },
+    "dias_nivel_4_ou_mais": {
+      "media": 41.962,
+      "sen_por_decada": 10.8501,
+      "p_mk": 0.0002,
+      "p_hamed_rao": 0.003
+    },
+    "noites_quentes_22": {
+      "media": 38.2802,
+      "sen_por_decada": 7.8302,
+      "p_mk": 0.0711,
+      "p_hamed_rao": 0.0711
+    },
+    "noites_frescas_20": {
+      "media": 69.2539,
+      "sen_por_decada": -4.631,
+      "p_mk": 0.0667,
+      "p_hamed_rao": 0.0667
+    },
+    "tmin_noite_media": {
+      "media": 19.9947,
+      "sen_por_decada": 0.3551,
+      "p_mk": 0.0907,
+      "p_hamed_rao": 0.0023
+    }
+  },
+  "anos_completude_90": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "tendencias_entradas": {
+    "t_media": {
+      "media": 19.9839,
+      "sen_por_decada": 0.076,
+      "p_mk": 0.7614
+    },
+    "ur_media": {
+      "media": 75.9706,
+      "sen_por_decada": 1.8501,
+      "p_mk": 0.0019
+    },
+    "vvel_media": {
+      "media": 1.5249,
+      "sen_por_decada": -0.125,
+      "p_mk": 0.0001
+    },
+    "vvel_media_dia": {
+      "media": 1.9301,
+      "sen_por_decada": -0.191,
+      "p_mk": 0.0
+    },
+    "vraj_media": {
+      "media": 4.7563,
+      "sen_por_decada": -0.0415,
+      "p_mk": 0.3153
+    },
+    "fracao_calmaria_<0,5": {
+      "media": 0.1308,
+      "sen_por_decada": -0.031,
+      "p_mk": 0.0161
+    },
+    "rad_w_media_dia": {
+      "media": 465.9389,
+      "sen_por_decada": 8.3455,
+      "p_mk": 0.129
+    },
+    "td_media": {
+      "media": 15.1901,
+      "sen_por_decada": 0.4578,
+      "p_mk": 0.0265
+    },
+    "tmrt_media_dia": {
+      "media": 44.5035,
+      "sen_por_decada": 0.5104,
+      "p_mk": 0.0377
+    },
+    "nebulosidade_dia": {
+      "media": 0.3308,
+      "sen_por_decada": -0.015,
+      "p_mk": 0.0265
+    }
+  },
+  "pettitt_entradas": {
+    "t_media": {
+      "p_valor": 0.3627,
+      "ultimo_antes_mudanca": 2013,
+      "media_antes": 19.8017,
+      "media_depois": 20.1812
+    },
+    "ur_media": {
+      "p_valor": 0.0039,
+      "ultimo_antes_mudanca": 2013,
+      "media_antes": 74.5606,
+      "media_depois": 77.498
+    },
+    "vvel_media": {
+      "p_valor": 0.0026,
+      "ultimo_antes_mudanca": 2009,
+      "media_antes": 1.648,
+      "media_depois": 1.4556
+    },
+    "vvel_media_dia": {
+      "p_valor": 0.0026,
+      "ultimo_antes_mudanca": 2010,
+      "media_antes": 2.0692,
+      "media_depois": 1.8374
+    },
+    "vraj_media": {
+      "p_valor": 0.295,
+      "ultimo_antes_mudanca": 2011,
+      "media_antes": 4.8421,
+      "media_depois": 4.6888
+    },
+    "fracao_calmaria_<0,5": {
+      "p_valor": 0.0098,
+      "ultimo_antes_mudanca": 2018,
+      "media_antes": 0.1535,
+      "media_depois": 0.0724
+    },
+    "rad_w_media_dia": {
+      "p_valor": 0.295,
+      "ultimo_antes_mudanca": 2011,
+      "media_antes": 458.1912,
+      "media_depois": 472.0264
+    },
+    "td_media": {
+      "p_valor": 0.0047,
+      "ultimo_antes_mudanca": 2013,
+      "media_antes": 14.7138,
+      "media_depois": 15.7062
+    },
+    "tmrt_media_dia": {
+      "p_valor": 0.027,
+      "ultimo_antes_mudanca": 2011,
+      "media_antes": 43.9246,
+      "media_depois": 44.9584
+    },
+    "nebulosidade_dia": {
+      "p_valor": 0.0666,
+      "ultimo_antes_mudanca": 2011,
+      "media_antes": 0.3459,
+      "media_depois": 0.3188
+    }
+  },
+  "contrafactuais": [
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "observado",
+      "sen_por_decada": 6.523,
+      "p_mk": 0.005,
+      "p_hamed_rao": 0.005,
+      "parcela_atribuida_%": NaN
+    },
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "vento_fixo",
+      "sen_por_decada": 3.305,
+      "p_mk": 0.059,
+      "p_hamed_rao": 0.059,
+      "parcela_atribuida_%": 49.331
+    },
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "ur_fixa",
+      "sen_por_decada": 5.479,
+      "p_mk": 0.047,
+      "p_hamed_rao": 0.047,
+      "parcela_atribuida_%": 16.009
+    },
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "vento_e_ur_fixos",
+      "sen_por_decada": 2.574,
+      "p_mk": 0.272,
+      "p_hamed_rao": 0.272,
+      "parcela_atribuida_%": 60.539
+    },
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "t_fixa",
+      "sen_por_decada": 6.728,
+      "p_mk": 0.018,
+      "p_hamed_rao": 0.018,
+      "parcela_atribuida_%": -3.148
+    },
+    {
+      "indicador": "dias_nivel_3_ou_mais",
+      "cenario": "radiacao_fixa",
+      "sen_por_decada": 5.984,
+      "p_mk": 0.016,
+      "p_hamed_rao": 0.016,
+      "parcela_atribuida_%": 8.26
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "observado",
+      "sen_por_decada": 83.798,
+      "p_mk": 0.005,
+      "p_hamed_rao": 0.005,
+      "parcela_atribuida_%": NaN
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "vento_fixo",
+      "sen_por_decada": 49.617,
+      "p_mk": 0.03,
+      "p_hamed_rao": 0.03,
+      "parcela_atribuida_%": 40.79
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "ur_fixa",
+      "sen_por_decada": 66.554,
+      "p_mk": 0.027,
+      "p_hamed_rao": 0.027,
+      "parcela_atribuida_%": 20.578
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "vento_e_ur_fixos",
+      "sen_por_decada": 35.588,
+      "p_mk": 0.141,
+      "p_hamed_rao": 0.141,
+      "parcela_atribuida_%": 57.531
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "t_fixa",
+      "sen_por_decada": 69.701,
+      "p_mk": 0.001,
+      "p_hamed_rao": 0.001,
+      "parcela_atribuida_%": 16.822
+    },
+    {
+      "indicador": "horas_utci_34",
+      "cenario": "radiacao_fixa",
+      "sen_por_decada": 85.923,
+      "p_mk": 0.01,
+      "p_hamed_rao": 0.01,
+      "parcela_atribuida_%": -2.536
+    }
+  ],
+  "teste_rmse": {
+    "1": {
+      "climatologia": 4.345,
+      "elasticnet": 1.458,
+      "lightgbm": 1.301,
+      "persistencia": 2.25,
+      "persistencia_diaria": 4.204,
+      "xgboost": 1.299
+    },
+    "6": {
+      "climatologia": 4.345,
+      "elasticnet": 2.908,
+      "lightgbm": 2.486,
+      "persistencia": 8.055,
+      "persistencia_diaria": 4.206,
+      "xgboost": 2.488
+    },
+    "24": {
+      "climatologia": 4.343,
+      "elasticnet": 3.552,
+      "lightgbm": 3.351,
+      "persistencia": 4.204,
+      "persistencia_diaria": 4.204,
+      "xgboost": 3.36
+    }
+  },
+  "teste_mae": {
+    "1": {
+      "climatologia": 3.513,
+      "elasticnet": 1.003,
+      "lightgbm": 0.881,
+      "persistencia": 1.453,
+      "persistencia_diaria": 3.105,
+      "xgboost": 0.88
+    },
+    "6": {
+      "climatologia": 3.512,
+      "elasticnet": 2.154,
+      "lightgbm": 1.773,
+      "persistencia": 6.169,
+      "persistencia_diaria": 3.107,
+      "xgboost": 1.772
+    },
+    "24": {
+      "climatologia": 3.513,
+      "elasticnet": 2.729,
+      "lightgbm": 2.505,
+      "persistencia": 3.105,
+      "persistencia_diaria": 3.105,
+      "xgboost": 2.516
+    }
+  },
+  "teste_skill_melhor_ref": {
+    "1": {
+      "climatologia": -2.73,
+      "elasticnet": 0.58,
+      "lightgbm": 0.665,
+      "persistencia": 0.0,
+      "persistencia_diaria": -2.492,
+      "xgboost": 0.667
+    },
+    "6": {
+      "climatologia": -0.067,
+      "elasticnet": 0.522,
+      "lightgbm": 0.651,
+      "persistencia": -2.667,
+      "persistencia_diaria": 0.0,
+      "xgboost": 0.65
+    },
+    "24": {
+      "climatologia": -0.067,
+      "elasticnet": 0.286,
+      "lightgbm": 0.364,
+      "persistencia": 0.0,
+      "persistencia_diaria": 0.0,
+      "xgboost": 0.361
+    }
+  },
+  "teste_csi": {
+    "28": {
+      "1": {
+        "climatologia": 0.617,
+        "elasticnet": 0.857,
+        "lightgbm": 0.869,
+        "persistencia": 0.771,
+        "persistencia_diaria": 0.638,
+        "xgboost": 0.872
+      },
+      "6": {
+        "climatologia": 0.619,
+        "elasticnet": 0.708,
+        "lightgbm": 0.748,
+        "persistencia": 0.237,
+        "persistencia_diaria": 0.639,
+        "xgboost": 0.747
+      },
+      "24": {
+        "climatologia": 0.617,
+        "elasticnet": 0.668,
+        "lightgbm": 0.693,
+        "persistencia": 0.638,
+        "persistencia_diaria": 0.638,
+        "xgboost": 0.696
+      }
+    },
+    "32": {
+      "1": {
+        "climatologia": 0.47,
+        "elasticnet": 0.801,
+        "lightgbm": 0.811,
+        "persistencia": 0.709,
+        "persistencia_diaria": 0.556,
+        "xgboost": 0.808
+      },
+      "6": {
+        "climatologia": 0.474,
+        "elasticnet": 0.612,
+        "lightgbm": 0.638,
+        "persistencia": 0.151,
+        "persistencia_diaria": 0.557,
+        "xgboost": 0.638
+      },
+      "24": {
+        "climatologia": 0.474,
+        "elasticnet": 0.562,
+        "lightgbm": 0.594,
+        "persistencia": 0.556,
+        "persistencia_diaria": 0.556,
+        "xgboost": 0.594
+      }
+    },
+    "34": {
+      "1": {
+        "climatologia": 0.289,
+        "elasticnet": 0.76,
+        "lightgbm": 0.772,
+        "persistencia": 0.672,
+        "persistencia_diaria": 0.483,
+        "xgboost": 0.769
+      },
+      "6": {
+        "climatologia": 0.292,
+        "elasticnet": 0.548,
+        "lightgbm": 0.574,
+        "persistencia": 0.122,
+        "persistencia_diaria": 0.482,
+        "xgboost": 0.571
+      },
+      "24": {
+        "climatologia": 0.293,
+        "elasticnet": 0.464,
+        "lightgbm": 0.481,
+        "persistencia": 0.482,
+        "persistencia_diaria": 0.482,
+        "xgboost": 0.471
+      }
+    },
+    "38": {
+      "1": {
+        "climatologia": 0.0,
+        "elasticnet": 0.692,
+        "lightgbm": 0.695,
+        "persistencia": 0.602,
+        "persistencia_diaria": 0.348,
+        "xgboost": 0.679
+      },
+      "6": {
+        "climatologia": 0.0,
+        "elasticnet": 0.318,
+        "lightgbm": 0.341,
+        "persistencia": 0.051,
+        "persistencia_diaria": 0.347,
+        "xgboost": 0.344
+      },
+      "24": {
+        "climatologia": 0.0,
+        "elasticnet": 0.222,
+        "lightgbm": 0.265,
+        "persistencia": 0.347,
+        "persistencia_diaria": 0.347,
+        "xgboost": 0.249
+      }
+    }
+  },
+  "probabilidades": [
+    {
+      "h": 1,
+      "limiar": 28.0,
+      "freq_obs": 0.248,
+      "brier": 0.024,
+      "brier_clim": 0.079,
+      "BSS": 0.691,
+      "ROC_AUC": 0.994
+    },
+    {
+      "h": 1,
+      "limiar": 32.0,
+      "freq_obs": 0.144,
+      "brier": 0.021,
+      "brier_clim": 0.061,
+      "BSS": 0.665,
+      "ROC_AUC": 0.994
+    },
+    {
+      "h": 1,
+      "limiar": 34.0,
+      "freq_obs": 0.098,
+      "brier": 0.017,
+      "brier_clim": 0.052,
+      "BSS": 0.665,
+      "ROC_AUC": 0.994
+    },
+    {
+      "h": 1,
+      "limiar": 38.0,
+      "freq_obs": 0.032,
+      "brier": 0.008,
+      "brier_clim": 0.025,
+      "BSS": 0.679,
+      "ROC_AUC": 0.996
+    },
+    {
+      "h": 6,
+      "limiar": 28.0,
+      "freq_obs": 0.248,
+      "brier": 0.05,
+      "brier_clim": 0.078,
+      "BSS": 0.363,
+      "ROC_AUC": 0.978
+    },
+    {
+      "h": 6,
+      "limiar": 32.0,
+      "freq_obs": 0.145,
+      "brier": 0.041,
+      "brier_clim": 0.061,
+      "BSS": 0.33,
+      "ROC_AUC": 0.978
+    },
+    {
+      "h": 6,
+      "limiar": 34.0,
+      "freq_obs": 0.099,
+      "brier": 0.034,
+      "brier_clim": 0.052,
+      "BSS": 0.349,
+      "ROC_AUC": 0.978
+    },
+    {
+      "h": 6,
+      "limiar": 38.0,
+      "freq_obs": 0.032,
+      "brier": 0.016,
+      "brier_clim": 0.025,
+      "BSS": 0.359,
+      "ROC_AUC": 0.983
+    },
+    {
+      "h": 24,
+      "limiar": 28.0,
+      "freq_obs": 0.249,
+      "brier": 0.064,
+      "brier_clim": 0.079,
+      "BSS": 0.186,
+      "ROC_AUC": 0.964
+    },
+    {
+      "h": 24,
+      "limiar": 32.0,
+      "freq_obs": 0.144,
+      "brier": 0.049,
+      "brier_clim": 0.062,
+      "BSS": 0.201,
+      "ROC_AUC": 0.969
+    },
+    {
+      "h": 24,
+      "limiar": 34.0,
+      "freq_obs": 0.099,
+      "brier": 0.041,
+      "brier_clim": 0.052,
+      "BSS": 0.215,
+      "ROC_AUC": 0.969
+    },
+    {
+      "h": 24,
+      "limiar": 38.0,
+      "freq_obs": 0.032,
+      "brier": 0.019,
+      "brier_clim": 0.025,
+      "BSS": 0.22,
+      "ROC_AUC": 0.975
+    }
+  ],
+  "intervalos": {
+    "1": {
+      "cobertura_90": 0.904,
+      "largura_media": 3.802
+    },
+    "6": {
+      "cobertura_90": 0.909,
+      "largura_media": 7.734
+    },
+    "24": {
+      "cobertura_90": 0.916,
+      "largura_media": 11.007
+    }
+  },
+  "dia_seguinte": [
+    {
+      "modelo": "persistencia",
+      "n_dias": 614,
+      "acerto_exato": 0.638,
+      "acerto_ate_1_nivel": 0.925,
+      "HSS_multiclasse": 0.453,
+      "POD_2+": 0.824,
+      "FAR_2+": 0.165,
+      "CSI_2+": 0.709,
+      "HSS_2+": 0.661,
+      "n_obs_2+": 307,
+      "POD_3+": 0.722,
+      "FAR_3+": 0.27,
+      "CSI_3+": 0.57,
+      "HSS_3+": 0.596,
+      "n_obs_3+": 198,
+      "POD_4+": 0.579,
+      "FAR_4+": 0.413,
+      "CSI_4+": 0.411,
+      "HSS_4+": 0.524,
+      "n_obs_4+": 76
+    },
+    {
+      "modelo": "persistencia_diaria",
+      "n_dias": 614,
+      "acerto_exato": 0.638,
+      "acerto_ate_1_nivel": 0.925,
+      "HSS_multiclasse": 0.453,
+      "POD_2+": 0.824,
+      "FAR_2+": 0.165,
+      "CSI_2+": 0.709,
+      "HSS_2+": 0.661,
+      "n_obs_2+": 307,
+      "POD_3+": 0.722,
+      "FAR_3+": 0.27,
+      "CSI_3+": 0.57,
+      "HSS_3+": 0.596,
+      "n_obs_3+": 198,
+      "POD_4+": 0.579,
+      "FAR_4+": 0.413,
+      "CSI_4+": 0.411,
+      "HSS_4+": 0.524,
+      "n_obs_4+": 76
+    },
+    {
+      "modelo": "climatologia",
+      "n_dias": 614,
+      "acerto_exato": 0.58,
+      "acerto_ate_1_nivel": 0.914,
+      "HSS_multiclasse": 0.347,
+      "POD_2+": 0.788,
+      "FAR_2+": 0.139,
+      "CSI_2+": 0.699,
+      "HSS_2+": 0.661,
+      "n_obs_2+": 307,
+      "POD_3+": 0.46,
+      "FAR_3+": 0.242,
+      "CSI_3+": 0.401,
+      "HSS_3+": 0.435,
+      "n_obs_3+": 198,
+      "POD_4+": 0.0,
+      "FAR_4+": NaN,
+      "CSI_4+": 0.0,
+      "HSS_4+": 0.0,
+      "n_obs_4+": 76
+    },
+    {
+      "modelo": "elasticnet",
+      "n_dias": 614,
+      "acerto_exato": 0.634,
+      "acerto_ate_1_nivel": 0.935,
+      "HSS_multiclasse": 0.434,
+      "POD_2+": 0.808,
+      "FAR_2+": 0.127,
+      "CSI_2+": 0.723,
+      "HSS_2+": 0.691,
+      "n_obs_2+": 307,
+      "POD_3+": 0.657,
+      "FAR_3+": 0.244,
+      "CSI_3+": 0.542,
+      "HSS_3+": 0.575,
+      "n_obs_3+": 198,
+      "POD_4+": 0.342,
+      "FAR_4+": 0.316,
+      "CSI_4+": 0.295,
+      "HSS_4+": 0.407,
+      "n_obs_4+": 76
+    },
+    {
+      "modelo": "lightgbm",
+      "n_dias": 614,
+      "acerto_exato": 0.668,
+      "acerto_ate_1_nivel": 0.941,
+      "HSS_multiclasse": 0.489,
+      "POD_2+": 0.831,
+      "FAR_2+": 0.111,
+      "CSI_2+": 0.752,
+      "HSS_2+": 0.726,
+      "n_obs_2+": 307,
+      "POD_3+": 0.641,
+      "FAR_3+": 0.181,
+      "CSI_3+": 0.562,
+      "HSS_3+": 0.609,
+      "n_obs_3+": 198,
+      "POD_4+": 0.382,
+      "FAR_4+": 0.31,
+      "CSI_4+": 0.326,
+      "HSS_4+": 0.442,
+      "n_obs_4+": 76
+    },
+    {
+      "modelo": "xgboost",
+      "n_dias": 614,
+      "acerto_exato": 0.666,
+      "acerto_ate_1_nivel": 0.94,
+      "HSS_multiclasse": 0.486,
+      "POD_2+": 0.834,
+      "FAR_2+": 0.108,
+      "CSI_2+": 0.757,
+      "HSS_2+": 0.733,
+      "n_obs_2+": 307,
+      "POD_3+": 0.606,
+      "FAR_3+": 0.189,
+      "CSI_3+": 0.531,
+      "HSS_3+": 0.577,
+      "n_obs_3+": 198,
+      "POD_4+": 0.368,
+      "FAR_4+": 0.222,
+      "CSI_4+": 0.333,
+      "HSS_4+": 0.457,
+      "n_obs_4+": 76
+    }
+  ],
+  "estudo_caso": {
+    "inicio": "2025-02-19",
+    "fim": "2025-03-08",
+    "dias": 18,
+    "nivel_max": 5,
+    "pico_utci": 45.90080286446284
+  }
+}

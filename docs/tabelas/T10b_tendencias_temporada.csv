@@ -1,0 +1,7 @@
+﻿indicador;n_anos;media;tau;p_mk;p_hamed_rao;sen_por_ano;sen_por_decada;variacao_relativa_decada_%;tendencia
+dias_nivel_2_ou_mais;22;94,9006;0,3983;0,0103;0,0103;0,8667;8,6667;9,1324;increasing
+dias_nivel_3_ou_mais;22;82,4018;0,4589;0,0031;0,0031;0,9397;9,3975;11,4044;increasing
+dias_nivel_4_ou_mais;22;41,9620;0,5714;0,0002;0,0030;1,0850;10,8501;25,8570;increasing
+noites_quentes_22;22;38,2802;0,2814;0,0711;0,0711;0,7830;7,8302;20,4550;no trend
+noites_frescas_20;22;69,2539;-0,2857;0,0667;0,0667;-0,4631;-4,6310;-6,6870;no trend
+tmin_noite_media;22;19,9947;0,2641;0,0907;0,0023;0,0355;0,3551;1,7761;no trend

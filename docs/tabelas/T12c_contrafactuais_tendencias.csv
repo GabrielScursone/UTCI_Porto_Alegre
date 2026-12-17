@@ -1,0 +1,13 @@
+﻿indicador;cenario;sen_por_decada;p_mk;p_hamed_rao;parcela_atribuida_%
+dias_nivel_3_ou_mais;observado;6,5229;0,0054;0,0054;
+dias_nivel_3_ou_mais;vento_fixo;3,3051;0,0585;0,0585;49,3314
+dias_nivel_3_ou_mais;ur_fixa;5,4787;0,0471;0,0471;16,0086
+dias_nivel_3_ou_mais;vento_e_ur_fixos;2,5740;0,2723;0,2723;60,5392
+dias_nivel_3_ou_mais;t_fixa;6,7282;0,0183;0,0183;-3,1482
+dias_nivel_3_ou_mais;radiacao_fixa;5,9841;0,0161;0,0161;8,2599
+horas_utci_34;observado;83,7977;0,0047;0,0047;
+horas_utci_34;vento_fixo;49,6167;0,0299;0,0299;40,7900
+horas_utci_34;ur_fixa;66,5540;0,0265;0,0265;20,5778
+horas_utci_34;vento_e_ur_fixos;35,5878;0,1412;0,1412;57,5313
+horas_utci_34;t_fixa;69,7010;0,0007;0,0007;16,8224
+horas_utci_34;radiacao_fixa;85,9226;0,0095;0,0095;-2,5357

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+dados/*.csv
+dados/*.gz
+catboost_info/
+entrega/
+manuscritos/node_modules/
+manuscritos/figuras_taac/*.tif

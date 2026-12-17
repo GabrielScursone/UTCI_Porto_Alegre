@@ -1,0 +1,23 @@
+﻿data;nivel;nivel_base;nivel_pre_acumulo;nivel_gatilho;tipo_n2;pico_utci;pico_temp;tmin_recuperacao;noite_seguinte_valida;horas_28;horas_32;horas_34;horas_38;horas_46;janela_ini;janela_fim;gatilho;ano;mes;temporada
+2025-02-17;1;1;1;1;;28,9534;24,4000;22,1000;True;1;0;0;0;0;;;Calor Nível 1 (Carga insuficiente para Calor Nível 2);2025;2;2025,0000
+2025-02-18;1;1;1;2;;35,1297;26,9000;19,2000;True;10;8;2;0;0;;;Calor Nível 2 atenuado por noite fresca (noite seguinte 19.2°C <20°);2025;2;2025,0000
+2025-02-19;3;3;3;3;;38,4489;30,9000;21,7000;True;11;9;7;1;0;10,0000;17,0000;UTCI ≥34°C por 7h (≥3h);2025;2;2025,0000
+2025-02-20;3;3;3;3;;37,4541;29,4000;21,2000;True;10;8;6;0;0;11,0000;19,0000;UTCI ≥34°C por 6h (≥3h);2025;2;2025,0000
+2025-02-21;4;4;4;4;;40,3727;32,1000;21,7000;True;12;11;10;5;0;12,0000;17,0000;UTCI ≥38°C por 5h (≥3h);2025;2;2025,0000
+2025-02-22;4;4;4;4;;39,7715;32,4000;21,9000;True;12;10;10;4;0;12,0000;16,0000;UTCI ≥38°C por 4h (≥3h);2025;2;2025,0000
+2025-02-23;4;4;4;4;;40,5403;32,9000;21,8000;True;12;10;10;6;0;11,0000;17,0000;UTCI ≥38°C por 6h (≥3h);2025;2;2025,0000
+2025-02-24;5;4;4;4;;42,0482;34,9000;24,7000;True;15;11;10;8;0;11,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (4d seguidos);2025;2;2025,0000
+2025-02-25;5;4;4;4;;44,6132;37,5000;24,2000;True;11;11;10;9;0;10,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (5d seguidos);2025;2;2025,0000
+2025-02-26;5;4;4;4;;41,8351;33,7000;23,8000;True;11;10;9;6;0;11,0000;17,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (6d seguidos);2025;2;2025,0000
+2025-02-27;5;4;4;4;;39,4017;31,5000;24,7000;True;16;11;10;3;0;12,0000;16,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (7d seguidos);2025;2;2025,0000
+2025-02-28;5;4;4;4;;42,3967;34,4000;25,4000;True;17;11;8;6;0;12,0000;18,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (8d seguidos);2025;2;2025,0000
+2025-03-01;5;4;4;4;;42,4910;34,0000;24,6000;True;16;10;10;6;0;10,0000;18,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (9d seguidos);2025;3;2025,0000
+2025-03-02;5;4;4;4;;43,8289;34,6000;24,4000;True;16;11;10;9;0;10,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (10d seguidos);2025;3;2025,0000
+2025-03-03;5;4;4;4;;45,9008;38,0000;22,7000;True;17;12;10;9;0;10,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (11d seguidos);2025;3;2025,0000
+2025-03-04;5;4;4;4;;43,0251;35,0000;24,3000;True;16;11;10;7;0;12,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (12d seguidos);2025;3;2025,0000
+2025-03-05;5;4;4;4;;42,9203;35,7000;23,4000;True;13;10;10;6;0;12,0000;18,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (13d seguidos);2025;3;2025,0000
+2025-03-06;5;4;4;4;;42,2657;35,5000;22,9000;True;13;9;8;6;0;12,0000;18,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (14d seguidos);2025;3;2025,0000
+2025-03-07;5;4;4;4;;42,6228;36,0000;24,9000;True;13;10;10;7;0;12,0000;19,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (15d seguidos);2025;3;2025,0000
+2025-03-08;5;4;4;4;;43,4091;36,3000;23,6000;True;16;12;10;7;0;11,0000;18,0000;Acúmulo: 3d anteriores + 4º dia em Calor Nível 4 (16d seguidos);2025;3;2025,0000
+2025-03-09;1;1;1;1;;28,2921;27,7000;17,9000;True;1;0;0;0;0;;;Calor Nível 1 (Carga insuficiente para Calor Nível 2);2025;3;2025,0000
+2025-03-10;1;1;1;2;;33,6450;26,3000;18,1000;True;9;3;0;0;0;;;Calor Nível 2 atenuado por noite fresca (noite seguinte 18.1°C <20°);2025;3;2025,0000

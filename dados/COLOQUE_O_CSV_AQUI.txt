@@ -1,0 +1,11 @@
+Coloque nesta pasta o arquivo horário da estação A801 usado no artigo
+(versão organizada pelo CISC a partir dos dados do INMET):
+inmet_A801_horario_UTCI_IBUTG_lucas.csv
+
+Separador ";" e vírgula decimal, com as colunas do INMET (data, hora UTC,
+precipitação, pressões, radiação global em kJ/m², temperaturas, ponto de
+orvalho, umidade relativa, direção, rajada e velocidade do vento).
+As colunas UTCI e IBUTG do arquivo não são usadas: o UTCI é recalculado
+pelo método do painel do CISC (src/conforto_cisc.py).
+
+Se usar outro nome ou outra pasta, ajuste ARQUIVO_DADOS em config.py.

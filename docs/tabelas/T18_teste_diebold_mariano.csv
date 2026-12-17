@@ -1,0 +1,16 @@
+﻿h;modelo;comparado_com;n;dm;p_valor;dif_mse
+1;lightgbm;persistencia;16652;-34,0117;0,0000;-3,3670
+1;lightgbm;persistencia_diaria;16534;-19,5222;0,0000;-15,9727
+1;lightgbm;climatologia;16652;-21,8689;0,0000;-17,1813
+1;lightgbm;elasticnet;16652;-17,5024;0,0000;-0,4329
+1;lightgbm;xgboost;16652;0,8630;0,3882;0,0071
+6;lightgbm;persistencia;16630;-36,4269;0,0000;-58,7026
+6;lightgbm;persistencia_diaria;16516;-15,8157;0,0000;-11,5021
+6;lightgbm;climatologia;16630;-17,7445;0,0000;-12,6950
+6;lightgbm;elasticnet;16630;-12,6922;0,0000;-2,2780
+6;lightgbm;xgboost;16630;-0,2016;0,8402;-0,0075
+24;lightgbm;persistencia;16605;-10,3417;0,0000;-6,4397
+24;lightgbm;persistencia_diaria;16605;-10,3417;0,0000;-6,4397
+24;lightgbm;climatologia;16605;-11,8360;0,0000;-7,6292
+24;lightgbm;elasticnet;16605;-4,9939;0,0000;-1,3835
+24;lightgbm;xgboost;16605;-0,6126;0,5402;-0,0549

@@ -1,0 +1,97 @@
+   219,144 horas de 2001-01-01 03:00:00 a 2026-01-01 02:00:00 (UTC); UTCI válida em 96.0% das horas
+7) Previsão da UTCI (modelos: ['elasticnet', 'lightgbm', 'xgboost']; validação: [2018, 2019, 2020, 2021, 2022, 2023]; teste: [2024, 2025])
+    h= 1 treino<=2017 elasticnet  n_treino=140,589 n_aval=8,334 (13s)
+    h= 1 treino<=2017 lightgbm    n_treino=140,589 n_aval=8,334 (13s)
+    h= 1 treino<=2017 xgboost     n_treino=140,589 n_aval=8,334 (17s)
+    h= 1 treino<=2018 elasticnet  n_treino=148,923 n_aval=8,721 (13s)
+    h= 1 treino<=2018 lightgbm    n_treino=148,923 n_aval=8,721 (13s)
+    h= 1 treino<=2018 xgboost     n_treino=148,923 n_aval=8,721 (17s)
+    h= 1 treino<=2019 elasticnet  n_treino=157,644 n_aval=8,772 (15s)
+    h= 1 treino<=2019 lightgbm    n_treino=157,644 n_aval=8,772 (12s)
+    h= 1 treino<=2019 xgboost     n_treino=157,644 n_aval=8,772 (16s)
+    h= 1 treino<=2020 elasticnet  n_treino=166,416 n_aval=8,653 (15s)
+    h= 1 treino<=2020 lightgbm    n_treino=166,416 n_aval=8,653 (14s)
+    h= 1 treino<=2020 xgboost     n_treino=166,416 n_aval=8,653 (15s)
+    h= 1 treino<=2021 elasticnet  n_treino=175,069 n_aval=8,694 (14s)
+    h= 1 treino<=2021 lightgbm    n_treino=175,069 n_aval=8,694 (12s)
+    h= 1 treino<=2021 xgboost     n_treino=175,069 n_aval=8,694 (17s)
+    h= 1 treino<=2022 elasticnet  n_treino=183,763 n_aval=8,572 (16s)
+    h= 1 treino<=2022 lightgbm    n_treino=183,763 n_aval=8,572 (12s)
+    h= 1 treino<=2022 xgboost     n_treino=183,763 n_aval=8,572 (15s)
+    h= 1 treino<=2023 elasticnet  n_treino=192,335 n_aval=16,652 (17s)
+    h= 1 treino<=2023 lightgbm    n_treino=192,335 n_aval=16,652 (13s)
+    h= 1 treino<=2023 xgboost     n_treino=192,335 n_aval=16,652 (16s)
+    h= 6 treino<=2017 elasticnet  n_treino=139,268 n_aval=8,278 (18s)
+    h= 6 treino<=2017 lightgbm    n_treino=139,268 n_aval=8,278 (11s)
+    h= 6 treino<=2017 xgboost     n_treino=139,268 n_aval=8,278 (16s)
+    h= 6 treino<=2018 elasticnet  n_treino=147,546 n_aval=8,709 (21s)
+    h= 6 treino<=2018 lightgbm    n_treino=147,546 n_aval=8,709 (11s)
+    h= 6 treino<=2018 xgboost     n_treino=147,546 n_aval=8,709 (16s)
+    h= 6 treino<=2019 elasticnet  n_treino=156,255 n_aval=8,770 (27s)
+    h= 6 treino<=2019 lightgbm    n_treino=156,255 n_aval=8,770 (12s)
+    h= 6 treino<=2019 xgboost     n_treino=156,255 n_aval=8,770 (18s)
+    h= 6 treino<=2020 elasticnet  n_treino=165,025 n_aval=8,646 (29s)
+    h= 6 treino<=2020 lightgbm    n_treino=165,025 n_aval=8,646 (12s)
+    h= 6 treino<=2020 xgboost     n_treino=165,025 n_aval=8,646 (15s)
+    h= 6 treino<=2021 elasticnet  n_treino=173,671 n_aval=8,690 (28s)
+    h= 6 treino<=2021 lightgbm    n_treino=173,671 n_aval=8,690 (13s)
+    h= 6 treino<=2021 xgboost     n_treino=173,671 n_aval=8,690 (16s)
+    h= 6 treino<=2022 elasticnet  n_treino=182,361 n_aval=8,549 (30s)
+    h= 6 treino<=2022 lightgbm    n_treino=182,361 n_aval=8,549 (12s)
+    h= 6 treino<=2022 xgboost     n_treino=182,361 n_aval=8,549 (16s)
+    h= 6 treino<=2023 elasticnet  n_treino=190,910 n_aval=16,630 (31s)
+    h= 6 treino<=2023 lightgbm    n_treino=190,910 n_aval=16,630 (12s)
+    h= 6 treino<=2023 xgboost     n_treino=190,910 n_aval=16,630 (14s)
+    h=24 treino<=2017 elasticnet  n_treino=138,006 n_aval=8,080 (14s)
+    h=24 treino<=2017 lightgbm    n_treino=138,006 n_aval=8,080 (9s)
+    h=24 treino<=2017 xgboost     n_treino=138,006 n_aval=8,080 (12s)
+    h=24 treino<=2018 elasticnet  n_treino=146,086 n_aval=8,706 (3s)
+    h=24 treino<=2018 lightgbm    n_treino=146,086 n_aval=8,706 (10s)
+    h=24 treino<=2018 xgboost     n_treino=146,086 n_aval=8,706 (14s)
+    h=24 treino<=2019 elasticnet  n_treino=154,792 n_aval=8,770 (19s)
+    h=24 treino<=2019 lightgbm    n_treino=154,792 n_aval=8,770 (10s)
+    h=24 treino<=2019 xgboost     n_treino=154,792 n_aval=8,770 (13s)
+    h=24 treino<=2020 elasticnet  n_treino=163,562 n_aval=8,631 (7s)
+    h=24 treino<=2020 lightgbm    n_treino=163,562 n_aval=8,631 (11s)
+    h=24 treino<=2020 xgboost     n_treino=163,562 n_aval=8,631 (13s)
+    h=24 treino<=2021 elasticnet  n_treino=172,193 n_aval=8,690 (26s)
+    h=24 treino<=2021 lightgbm    n_treino=172,193 n_aval=8,690 (12s)
+    h=24 treino<=2021 xgboost     n_treino=172,193 n_aval=8,690 (14s)
+    h=24 treino<=2022 elasticnet  n_treino=180,883 n_aval=8,534 (17s)
+    h=24 treino<=2022 lightgbm    n_treino=180,883 n_aval=8,534 (12s)
+    h=24 treino<=2022 xgboost     n_treino=180,883 n_aval=8,534 (15s)
+    h=24 treino<=2023 elasticnet  n_treino=189,417 n_aval=16,605 (27s)
+    h=24 treino<=2023 lightgbm    n_treino=189,417 n_aval=16,605 (12s)
+    h=24 treino<=2023 xgboost     n_treino=189,417 n_aval=16,605 (15s)
+h                       1      6      24
+modelo                                  
+climatologia         4.361  4.360  4.353
+elasticnet           1.503  2.964  3.663
+lightgbm             1.349  2.535  3.465
+persistencia         2.356  8.339  4.415
+persistencia_diaria  4.416  4.413  4.415
+xgboost              1.350  2.541  3.470
+                modelo  n_dias  acerto_exato  acerto_ate_1_nivel  HSS_multiclasse  POD_2+  FAR_2+  CSI_2+  HSS_2+  n_obs_2+  POD_3+  FAR_3+  CSI_3+  HSS_3+  n_obs_3+  POD_4+  FAR_4+  CSI_4+  HSS_4+  n_obs_4+
+0         persistencia     614         0.638               0.925            0.453   0.824   0.165   0.709   0.661       307   0.722   0.270   0.570   0.596       198   0.579   0.413   0.411   0.524        76
+1  persistencia_diaria     614         0.638               0.925            0.453   0.824   0.165   0.709   0.661       307   0.722   0.270   0.570   0.596       198   0.579   0.413   0.411   0.524        76
+2         climatologia     614         0.580               0.914            0.347   0.788   0.139   0.699   0.661       307   0.460   0.242   0.401   0.435       198   0.000     NaN   0.000   0.000        76
+3           elasticnet     614         0.634               0.935            0.434   0.808   0.127   0.723   0.691       307   0.657   0.244   0.542   0.575       198   0.342   0.316   0.295   0.407        76
+4             lightgbm     614         0.668               0.941            0.489   0.831   0.111   0.752   0.726       307   0.641   0.181   0.562   0.609       198   0.382   0.310   0.326   0.442        76
+5              xgboost     614         0.666               0.940            0.486   0.834   0.108   0.757   0.733       307   0.606   0.189   0.531   0.577       198   0.368   0.222   0.333   0.457        76
+h                       1      6      24
+modelo                                  
+climatologia         4.345  4.345  4.343
+elasticnet           1.458  2.908  3.552
+lightgbm             1.301  2.486  3.351
+persistencia         2.250  8.055  4.204
+persistencia_diaria  4.204  4.206  4.204
+xgboost              1.299  2.488  3.360
+h                       1      6      24
+modelo                                  
+climatologia        -2.730 -0.067 -0.067
+elasticnet           0.580  0.522  0.286
+lightgbm             0.665  0.651  0.364
+persistencia         0.000 -2.667  0.000
+persistencia_diaria -2.492  0.000  0.000
+xgboost              0.667  0.650  0.361
+Fim em 17.8 min. Resultados em /home/claude/utci_poa/resultados/artigo_taac
