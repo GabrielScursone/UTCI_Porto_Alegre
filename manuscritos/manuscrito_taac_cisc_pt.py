@@ -738,10 +738,11 @@ def montar():
             "Revisão e edição, todos os autores.]] Todos os autores leram e aprovaram a versão final.")
     S.plain("**Disponibilidade dos dados** Os dados horários da estação A801 estão disponíveis no portal de dados "
             "históricos do INMET (https://portal.inmet.gov.br/dadoshistoricos). A série horária de UTCI e Tmrt calculada "
-            "neste estudo, os níveis de cada dia e todas as tabelas de resultados estão em [[link do repositório no "
-            "GitHub]] e [[DOI no Zenodo]], e podem ser explorados no painel interativo [[link do GitHub Pages]].")
-    S.plain("**Disponibilidade do código** O código em Python que reproduz todas as tabelas e figuras está em [[link do "
-            "repositório no GitHub]]. As funções de UTCI e de níveis de calor são as do painel do CISC "
+            "neste estudo, os níveis de cada dia e todas as tabelas de resultados estão em "
+            "https://github.com/GabrielScursone/UTCI_Porto_Alegre ([[DOI no Zenodo]]) e podem ser explorados no painel "
+            "interativo https://gabrielscursone.github.io/UTCI_Porto_Alegre/.")
+    S.plain("**Disponibilidade do código** O código em Python que reproduz todas as tabelas e figuras está em "
+            "https://github.com/GabrielScursone/UTCI_Porto_Alegre. As funções de UTCI e de níveis de calor são as do painel do CISC "
             "(https://github.com/ciscpoa/Painel_Sensacao_Termica_POA).")
     S.plain("**Aprovação ética** Não se aplica. O estudo usa apenas dados meteorológicos públicos.")
 
